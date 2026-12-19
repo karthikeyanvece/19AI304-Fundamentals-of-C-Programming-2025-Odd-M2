@@ -40,21 +40,21 @@ int main(void)
     if (math < 0 || math > 100 || science < 0 || science > 100 ||
         english < 0 || english > 100)
     {
-        printf("Invalid marks. Enter marks from 0 to 100.\\n");
+        printf("Invalid marks. Enter marks from 0 to 100.\n");
         return 1;
     }
 
     average = (math + science + english) / 3.0f;
-    printf("Average Marks = %.2f\\n", average);
+    printf("Average Marks = %.2f\n", average);
 
     if (average >= 90.0f)
-        printf("Grade A\\n");
+        printf("Grade A\n");
     else if (average >= 75.0f)
-        printf("Grade B\\n");
+        printf("Grade B\n");
     else if (average >= 50.0f)
-        printf("Grade C\\n");
+        printf("Grade C\n");
     else
-        printf("Grade F\\n");
+        printf("Grade F\n");
 
     return 0;
 }
@@ -95,9 +95,9 @@ int main(void)
 {
     int i;
 
-    printf("Multiplication Table of 15\\n");
+    printf("Multiplication Table of 15\n");
     for (i = 1; i <= 10; i++)
-        printf("15 x %d = %d\\n", i, 15 * i);
+        printf("15 x %d = %d\n", i, 15 * i);
 
     return 0;
 }
@@ -164,9 +164,9 @@ int main(void)
     }
 
     if (isPrime)
-        printf("%d is a prime number\\n", n);
+        printf("%d is a prime number\n", n);
     else
-        printf("%d is not a prime number\\n", n);
+        printf("%d is not a prime number\n", n);
 
     return 0;
 }
@@ -221,7 +221,7 @@ int main(void)
             else
                 printf(" ");
         }
-        printf("\\n");
+        printf("\n");
     }
 
     return 0;
@@ -266,7 +266,7 @@ int main(void)
 {
     int i, j;
 
-    printf("0\\n");
+    printf("0\n");
 
     for (i = 7; i >= 1; i--)
     {
@@ -281,7 +281,7 @@ int main(void)
             if (j > i) printf(" ");
         }
 
-        printf("\\n");
+        printf("\n");
     }
 
     return 0;
